@@ -1,0 +1,1 @@
+# exemplo_django_3mb_2026
